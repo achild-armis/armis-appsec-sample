@@ -1,8 +1,8 @@
 {
   "@context": "https://openvex.dev/ns/v0.2.0",
-  "@id": "https://openvex.dev/docs/vex-0c8ee0d5-e0e5-4875-9307-f781146e44b3",
+  "@id": "https://openvex.dev/docs/vex-b23c8225-2b8d-4ea2-89a3-4f741b4e855e",
   "author": "Armis AppSec",
-  "timestamp": "2026-11-28T15:31:22.471865+00:00",
+  "timestamp": "2026-11-29T15:33:15.386447+00:00",
   "version": 1,
   "statements": []
 }

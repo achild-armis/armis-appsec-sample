@@ -2,14 +2,14 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:802e3480-cc38-4ef1-aaec-4f9fc874b3c0",
+  "serialNumber": "urn:uuid:781f2089-d591-4215-9dfb-bbc8a542e39b",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-28T15:25:05+00:00",
+    "timestamp": "2026-11-29T15:27:25+00:00",
     "component": {
-      "bom-ref": "fafc749c-fe17-4058-a3d7-1de508283520",
+      "bom-ref": "85877aac-14dc-4f15-bc0b-d3f2926b8b8c",
       "type": "application",
-      "name": "/tmp/scan_6b0af24733f47d93832c3ade_filtered",
+      "name": "/tmp/scan_6b0c444dce74a6b392551bdd_filtered",
       "properties": [
         {
           "name": "SchemaVersion",
@@ -20,7 +20,7 @@
   },
   "components": [
     {
-      "bom-ref": "fb72eac3-1ac7-49ec-b893-9afdc5360208",
+      "bom-ref": "3e4fe5a3-9591-4f3f-9cfc-178f7e67ca8e",
       "type": "application",
       "name": "requirements.txt",
       "properties": [
@@ -63,16 +63,16 @@
   ],
   "dependencies": [
     {
-      "ref": "fafc749c-fe17-4058-a3d7-1de508283520",
-      "dependsOn": [
-        "fb72eac3-1ac7-49ec-b893-9afdc5360208"
-      ]
-    },
-    {
-      "ref": "fb72eac3-1ac7-49ec-b893-9afdc5360208",
+      "ref": "3e4fe5a3-9591-4f3f-9cfc-178f7e67ca8e",
       "dependsOn": [
         "pkg:pypi/asyncpg@0.29.0",
         "pkg:pypi/httpx@0.27.0"
+      ]
+    },
+    {
+      "ref": "85877aac-14dc-4f15-bc0b-d3f2926b8b8c",
+      "dependsOn": [
+        "3e4fe5a3-9591-4f3f-9cfc-178f7e67ca8e"
       ]
     },
     {
