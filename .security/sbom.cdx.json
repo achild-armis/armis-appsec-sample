@@ -2,14 +2,14 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:02d21576-11a1-4337-9146-a41972b3bfd6",
+  "serialNumber": "urn:uuid:1aa8e1ff-4112-43b3-9ed8-25df5b6b4f29",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-30T18:58:33+00:00",
+    "timestamp": "2026-12-02T02:06:29+00:00",
     "component": {
-      "bom-ref": "d3f406e7-e794-498f-8d95-cf6ea680bfcc",
+      "bom-ref": "0579a254-0674-460c-a6f7-974485bf79bb",
       "type": "application",
-      "name": "/tmp/scan_6b0dc748a09f8fd1de5b7858_filtered",
+      "name": "/tmp/scan_6b0f7d11a71abc5329b6abdb_filtered",
       "properties": [
         {
           "name": "SchemaVersion",
@@ -20,7 +20,7 @@
   },
   "components": [
     {
-      "bom-ref": "57e43bb3-eb4b-4bef-92de-20afc796e8ee",
+      "bom-ref": "b2a75775-5236-497c-80d0-1ff941eb0217",
       "type": "application",
       "name": "requirements.txt",
       "properties": [
@@ -180,7 +180,13 @@
   ],
   "dependencies": [
     {
-      "ref": "57e43bb3-eb4b-4bef-92de-20afc796e8ee",
+      "ref": "0579a254-0674-460c-a6f7-974485bf79bb",
+      "dependsOn": [
+        "b2a75775-5236-497c-80d0-1ff941eb0217"
+      ]
+    },
+    {
+      "ref": "b2a75775-5236-497c-80d0-1ff941eb0217",
       "dependsOn": [
         "pkg:pypi/anyio@4.16.0",
         "pkg:pypi/asyncpg@0.29.0",
@@ -191,12 +197,6 @@
         "pkg:pypi/idna@3.20",
         "pkg:pypi/sniffio@1.3.1",
         "pkg:pypi/typing-extensions@4.16.0"
-      ]
-    },
-    {
-      "ref": "d3f406e7-e794-498f-8d95-cf6ea680bfcc",
-      "dependsOn": [
-        "57e43bb3-eb4b-4bef-92de-20afc796e8ee"
       ]
     },
     {
@@ -228,11 +228,11 @@
     {
       "ref": "pkg:pypi/httpx@0.27.0",
       "dependsOn": [
+        "pkg:pypi/sniffio@1.3.1",
         "pkg:pypi/certifi@2026.11.20",
         "pkg:pypi/idna@3.20",
-        "pkg:pypi/httpcore@1.0.9",
         "pkg:pypi/anyio@4.16.0",
-        "pkg:pypi/sniffio@1.3.1"
+        "pkg:pypi/httpcore@1.0.9"
       ]
     },
     {
