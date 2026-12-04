@@ -2,14 +2,14 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:4d4156fe-7797-4fad-820f-33a91d868272",
+  "serialNumber": "urn:uuid:d9124029-6eb3-4d57-9528-563387701679",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-03T06:52:39+00:00",
+    "timestamp": "2026-12-04T14:41:18+00:00",
     "component": {
-      "bom-ref": "d899df8b-25d3-4cd4-9440-c9d69da64f38",
+      "bom-ref": "2ace470a-b1a6-4cca-83d6-92db5bcbfaab",
       "type": "application",
-      "name": "/tmp/scan_6b1111aa8d4b76b2d12dec9c_filtered",
+      "name": "/tmp/scan_6b12d0f96f90e28bacc7df3a_filtered",
       "properties": [
         {
           "name": "SchemaVersion",
@@ -20,7 +20,7 @@
   },
   "components": [
     {
-      "bom-ref": "32e0c6a4-6e2b-4020-9e0f-830bb956b2c0",
+      "bom-ref": "432eae4c-1334-4598-9d9a-7a4c68d764d2",
       "type": "application",
       "name": "requirements.txt",
       "properties": [
@@ -35,11 +35,77 @@
       ]
     },
     {
+      "bom-ref": "pkg:pypi/anyio@4.16.0",
+      "type": "library",
+      "name": "anyio",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
+      "properties": [
+        {
+          "name": "PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
       "bom-ref": "pkg:pypi/asyncpg@0.29.0",
       "type": "library",
       "name": "asyncpg",
       "version": "0.29.0",
       "purl": "pkg:pypi/asyncpg@0.29.0",
+      "properties": [
+        {
+          "name": "PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/certifi@2026.11.20",
+      "type": "library",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "properties": [
+        {
+          "name": "PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/h11@0.16.0",
+      "type": "library",
+      "name": "h11",
+      "version": "0.16.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/h11@0.16.0",
+      "properties": [
+        {
+          "name": "PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/httpcore@1.0.9",
+      "type": "library",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/httpcore@1.0.9",
       "properties": [
         {
           "name": "PkgType",
@@ -59,20 +125,85 @@
           "value": "pip"
         }
       ]
+    },
+    {
+      "bom-ref": "pkg:pypi/idna@3.21",
+      "type": "library",
+      "name": "idna",
+      "version": "3.21",
+      "purl": "pkg:pypi/idna@3.21",
+      "properties": [
+        {
+          "name": "PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sniffio@1.3.1",
+      "type": "library",
+      "name": "sniffio",
+      "version": "1.3.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/sniffio@1.3.1",
+      "properties": [
+        {
+          "name": "PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "type": "library",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "properties": [
+        {
+          "name": "PkgType",
+          "value": "pip"
+        }
+      ]
     }
   ],
   "dependencies": [
     {
-      "ref": "32e0c6a4-6e2b-4020-9e0f-830bb956b2c0",
+      "ref": "2ace470a-b1a6-4cca-83d6-92db5bcbfaab",
       "dependsOn": [
-        "pkg:pypi/asyncpg@0.29.0",
-        "pkg:pypi/httpx@0.27.0"
+        "432eae4c-1334-4598-9d9a-7a4c68d764d2"
       ]
     },
     {
-      "ref": "d899df8b-25d3-4cd4-9440-c9d69da64f38",
+      "ref": "432eae4c-1334-4598-9d9a-7a4c68d764d2",
       "dependsOn": [
-        "32e0c6a4-6e2b-4020-9e0f-830bb956b2c0"
+        "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/asyncpg@0.29.0",
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/h11@0.16.0",
+        "pkg:pypi/httpcore@1.0.9",
+        "pkg:pypi/httpx@0.27.0",
+        "pkg:pypi/idna@3.21",
+        "pkg:pypi/sniffio@1.3.1",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/anyio@4.16.0",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/idna@3.21"
       ]
     },
     {
@@ -80,7 +211,40 @@
       "dependsOn": []
     },
     {
+      "ref": "pkg:pypi/certifi@2026.11.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/h11@0.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/httpcore@1.0.9",
+      "dependsOn": [
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/h11@0.16.0"
+      ]
+    },
+    {
       "ref": "pkg:pypi/httpx@0.27.0",
+      "dependsOn": [
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/httpcore@1.0.9",
+        "pkg:pypi/sniffio@1.3.1",
+        "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/idna@3.21"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/idna@3.21",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sniffio@1.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.16.0",
       "dependsOn": []
     }
   ],
