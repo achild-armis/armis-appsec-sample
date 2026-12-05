@@ -2,14 +2,14 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:d9124029-6eb3-4d57-9528-563387701679",
+  "serialNumber": "urn:uuid:662b0453-95cb-4f65-a783-eff653adfd17",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-04T14:41:18+00:00",
+    "timestamp": "2026-12-05T15:31:58+00:00",
     "component": {
-      "bom-ref": "2ace470a-b1a6-4cca-83d6-92db5bcbfaab",
+      "bom-ref": "b10b7d56-a1d8-4e68-8dba-1ad5a9e8efed",
       "type": "application",
-      "name": "/tmp/scan_6b12d0f96f90e28bacc7df3a_filtered",
+      "name": "/tmp/scan_6b142e5dd01c6d2743cda11e_filtered",
       "properties": [
         {
           "name": "SchemaVersion",
@@ -20,7 +20,7 @@
   },
   "components": [
     {
-      "bom-ref": "432eae4c-1334-4598-9d9a-7a4c68d764d2",
+      "bom-ref": "94ee6cb1-e2ca-432c-9bde-c7756493e862",
       "type": "application",
       "name": "requirements.txt",
       "properties": [
@@ -180,13 +180,7 @@
   ],
   "dependencies": [
     {
-      "ref": "2ace470a-b1a6-4cca-83d6-92db5bcbfaab",
-      "dependsOn": [
-        "432eae4c-1334-4598-9d9a-7a4c68d764d2"
-      ]
-    },
-    {
-      "ref": "432eae4c-1334-4598-9d9a-7a4c68d764d2",
+      "ref": "94ee6cb1-e2ca-432c-9bde-c7756493e862",
       "dependsOn": [
         "pkg:pypi/anyio@4.16.0",
         "pkg:pypi/asyncpg@0.29.0",
@@ -197,6 +191,12 @@
         "pkg:pypi/idna@3.21",
         "pkg:pypi/sniffio@1.3.1",
         "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "b10b7d56-a1d8-4e68-8dba-1ad5a9e8efed",
+      "dependsOn": [
+        "94ee6cb1-e2ca-432c-9bde-c7756493e862"
       ]
     },
     {
@@ -228,10 +228,10 @@
     {
       "ref": "pkg:pypi/httpx@0.27.0",
       "dependsOn": [
-        "pkg:pypi/certifi@2026.11.20",
-        "pkg:pypi/httpcore@1.0.9",
-        "pkg:pypi/sniffio@1.3.1",
         "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/sniffio@1.3.1",
+        "pkg:pypi/httpcore@1.0.9",
+        "pkg:pypi/certifi@2026.11.20",
         "pkg:pypi/idna@3.21"
       ]
     },
