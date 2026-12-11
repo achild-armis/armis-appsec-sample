@@ -2,14 +2,14 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:789c8ad2-1ac2-44e2-8709-ce82e94cad05",
+  "serialNumber": "urn:uuid:e779f790-8147-4b7c-8ddb-392ee866449b",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-10T22:21:49+00:00",
+    "timestamp": "2026-12-11T23:14:25+00:00",
     "component": {
-      "bom-ref": "e8c93cca-80af-46ac-a027-4a7572fdb827",
+      "bom-ref": "e0d18adc-5b2c-43d4-9b45-959bc6fdd949",
       "type": "application",
-      "name": "/tmp/scan_6b1b25f0030f10adc38cc62b_filtered",
+      "name": "/tmp/scan_6b1c83c2799d057825a2867e_filtered",
       "properties": [
         {
           "name": "SchemaVersion",
@@ -20,7 +20,7 @@
   },
   "components": [
     {
-      "bom-ref": "c5699537-62dc-4bd4-8d98-c62347c96887",
+      "bom-ref": "aed50e01-65cc-4cd4-ae22-b03b6c08a0a5",
       "type": "application",
       "name": "requirements.txt",
       "properties": [
@@ -127,11 +127,11 @@
       ]
     },
     {
-      "bom-ref": "pkg:pypi/idna@3.21",
+      "bom-ref": "pkg:pypi/idna@3.22",
       "type": "library",
       "name": "idna",
-      "version": "3.21",
-      "purl": "pkg:pypi/idna@3.21",
+      "version": "3.22",
+      "purl": "pkg:pypi/idna@3.22",
       "properties": [
         {
           "name": "PkgType",
@@ -180,7 +180,7 @@
   ],
   "dependencies": [
     {
-      "ref": "c5699537-62dc-4bd4-8d98-c62347c96887",
+      "ref": "aed50e01-65cc-4cd4-ae22-b03b6c08a0a5",
       "dependsOn": [
         "pkg:pypi/anyio@4.16.0",
         "pkg:pypi/asyncpg@0.29.0",
@@ -188,22 +188,22 @@
         "pkg:pypi/h11@0.16.0",
         "pkg:pypi/httpcore@1.0.9",
         "pkg:pypi/httpx@0.27.0",
-        "pkg:pypi/idna@3.21",
+        "pkg:pypi/idna@3.22",
         "pkg:pypi/sniffio@1.3.1",
         "pkg:pypi/typing-extensions@4.16.0"
       ]
     },
     {
-      "ref": "e8c93cca-80af-46ac-a027-4a7572fdb827",
+      "ref": "e0d18adc-5b2c-43d4-9b45-959bc6fdd949",
       "dependsOn": [
-        "c5699537-62dc-4bd4-8d98-c62347c96887"
+        "aed50e01-65cc-4cd4-ae22-b03b6c08a0a5"
       ]
     },
     {
       "ref": "pkg:pypi/anyio@4.16.0",
       "dependsOn": [
-        "pkg:pypi/typing-extensions@4.16.0",
-        "pkg:pypi/idna@3.21"
+        "pkg:pypi/idna@3.22",
+        "pkg:pypi/typing-extensions@4.16.0"
       ]
     },
     {
@@ -221,22 +221,22 @@
     {
       "ref": "pkg:pypi/httpcore@1.0.9",
       "dependsOn": [
-        "pkg:pypi/certifi@2026.11.20",
-        "pkg:pypi/h11@0.16.0"
+        "pkg:pypi/h11@0.16.0",
+        "pkg:pypi/certifi@2026.11.20"
       ]
     },
     {
       "ref": "pkg:pypi/httpx@0.27.0",
       "dependsOn": [
-        "pkg:pypi/certifi@2026.11.20",
-        "pkg:pypi/httpcore@1.0.9",
-        "pkg:pypi/anyio@4.16.0",
         "pkg:pypi/sniffio@1.3.1",
-        "pkg:pypi/idna@3.21"
+        "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/idna@3.22",
+        "pkg:pypi/httpcore@1.0.9",
+        "pkg:pypi/certifi@2026.11.20"
       ]
     },
     {
-      "ref": "pkg:pypi/idna@3.21",
+      "ref": "pkg:pypi/idna@3.22",
       "dependsOn": []
     },
     {
