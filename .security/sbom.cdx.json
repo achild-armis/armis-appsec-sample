@@ -2,14 +2,14 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:32a19500-027b-4c77-8142-1bd02e3f55d2",
+  "serialNumber": "urn:uuid:2a0d5a8a-584a-4f89-93bf-0a7fbb0031ab",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-15T01:15:52+00:00",
+    "timestamp": "2026-12-16T02:15:09+00:00",
     "component": {
-      "bom-ref": "4c353435-5f3f-4652-a824-38bba72e7c24",
+      "bom-ref": "eb20564c-f05c-4959-bd40-04b79078c405",
       "type": "application",
-      "name": "/tmp/scan_6b2094b91c87c8d8ddc0870a_filtered",
+      "name": "/tmp/scan_6b21f42184f26eeb62acebaf_filtered",
       "properties": [
         {
           "name": "SchemaVersion",
@@ -20,7 +20,7 @@
   },
   "components": [
     {
-      "bom-ref": "91abbf67-162f-4818-a15d-e8684551c97c",
+      "bom-ref": "3f17d1d8-98a1-4ffe-81d1-a8f13868dc2d",
       "type": "application",
       "name": "requirements.txt",
       "properties": [
@@ -180,13 +180,7 @@
   ],
   "dependencies": [
     {
-      "ref": "4c353435-5f3f-4652-a824-38bba72e7c24",
-      "dependsOn": [
-        "91abbf67-162f-4818-a15d-e8684551c97c"
-      ]
-    },
-    {
-      "ref": "91abbf67-162f-4818-a15d-e8684551c97c",
+      "ref": "3f17d1d8-98a1-4ffe-81d1-a8f13868dc2d",
       "dependsOn": [
         "pkg:pypi/anyio@4.16.0",
         "pkg:pypi/asyncpg@0.29.0",
@@ -200,10 +194,16 @@
       ]
     },
     {
+      "ref": "eb20564c-f05c-4959-bd40-04b79078c405",
+      "dependsOn": [
+        "3f17d1d8-98a1-4ffe-81d1-a8f13868dc2d"
+      ]
+    },
+    {
       "ref": "pkg:pypi/anyio@4.16.0",
       "dependsOn": [
-        "pkg:pypi/typing-extensions@4.16.0",
-        "pkg:pypi/idna@3.22"
+        "pkg:pypi/idna@3.22",
+        "pkg:pypi/typing-extensions@4.16.0"
       ]
     },
     {
@@ -228,11 +228,11 @@
     {
       "ref": "pkg:pypi/httpx@0.27.0",
       "dependsOn": [
+        "pkg:pypi/httpcore@1.0.9",
         "pkg:pypi/anyio@4.16.0",
         "pkg:pypi/sniffio@1.3.1",
-        "pkg:pypi/httpcore@1.0.9",
-        "pkg:pypi/certifi@2026.11.20",
-        "pkg:pypi/idna@3.22"
+        "pkg:pypi/idna@3.22",
+        "pkg:pypi/certifi@2026.11.20"
       ]
     },
     {
